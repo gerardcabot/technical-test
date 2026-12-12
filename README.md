@@ -1,4 +1,4 @@
-# Pluto Data technical test
+# Data technical test
 
 Two parts:
 
